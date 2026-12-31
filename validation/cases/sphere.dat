@@ -1,0 +1,27 @@
+run no           100
+grid type        s3d
+ncom               1
+disc               f
+type            plum
+mass         1.0
+scale        1.0      15.0
+dftype        none
+grid size        301   400.0
+lmax               4
+sect               1
+skip
+time step    0.02
+zones              1
+lscale        10.0
+offgrid            t  f   f  f
+icmp               1
+npar          @N1@
+start        f   f   f
+z0init      1.0
+end data for pop 1
+analysis     1.0             1
+save
+intg
+end of results file instructions
+end
+end time    10.0

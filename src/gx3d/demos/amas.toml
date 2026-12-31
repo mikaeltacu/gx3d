@@ -1,0 +1,13 @@
+# Globular cluster: stars meet one another, the heavy ones sink to the centre.
+name = "amas"
+type = "cluster"
+
+[cluster]
+stars = 2000
+depth = 6.0        # central potential W0: 3 for a loose cluster, 9 for a very concentrated one
+core = 0.3
+masses = "kroupa"  # or "equal"
+
+[time]
+end = 100.0
+frame = 0.25

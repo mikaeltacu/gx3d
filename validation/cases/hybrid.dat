@@ -1,0 +1,47 @@
+run no           100
+grid type        hyb         2
+1st type         p3d
+2nd type         s3d
+ncom               2
+disc               t
+type             exp
+mass         1.0
+scale        1.0       5.0
+dftype        none     1.5
+taper              f
+disc               f
+type            hern
+mass         8.0
+scale        6.0      30.0
+dftype        none
+grid size         76       128        45
+z spacing     0.5
+HASH               8
+softl         0.6              2
+sect               1
+skip
+grid size        301   600.0
+lmax               4
+time step     0.02
+zones              1
+lscale            10
+offgrid            t  f  f   f
+uqmass             t
+icmp               1
+pgrd               1
+npar          @N1@
+start        f   f   f
+z0init        0.1
+end data for pop 1
+icmp               2
+pgrd               2
+npar          @N2@
+start        f   f   f
+z0init        1.0
+end data for pop 2
+analysis     1.0             1
+save
+intg
+end of results file instructions
+end
+end time    10.0

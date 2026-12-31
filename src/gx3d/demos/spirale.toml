@@ -1,0 +1,25 @@
+# Submaximal disc in a rigid halo: particle noise, amplified by the disc,
+# gives rise to spiral arms.
+name = "spirale"
+
+[disc]
+particles = 2_000_000
+start = "cool"        # "cool": random motions set by Q; "cold": circular orbits
+Q = 1.2               # Toomre's criterion
+radius = 5.0          # edge of the disc (same unit as scale)
+
+[halo]                # rigid logarithmic halo; delete this section to do without
+speed = 0.55
+core = 1.0
+
+[grid]
+rings = 150
+spokes = 192
+unit = 0.05           # size of the central cells
+softening = 0.1
+harmonics = 8         # harmonics m = 0 .. 8; a list is accepted too
+
+[time]
+step = 0.04
+end = 120.0
+frame = 0.4           # interval between two pictures of the movie

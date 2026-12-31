@@ -1,0 +1,19 @@
+# Thick disc in a live halo: a bar forms and exchanges angular momentum with the halo.
+name = "barre3d"
+type = "galaxy"
+
+[disc]
+particles = 500_000
+Q = 1.2
+height = 0.1
+
+[halo]
+particles = 1_000_000
+mass = 8.0
+scale = 6.0
+radius = 30.0
+
+[time]
+step = 0.04
+end = 100.0
+frame = 0.4

@@ -1,0 +1,29 @@
+{
+ "sphere": {
+  "ns_per_particle_step": 202,
+  "cluster": {
+   "particles": 100000,
+   "moved": 1.7954500355170318,
+   "median": 0.00021004709219470886,
+   "percentile_99": 0.0008272718861334859,
+   "double_precision_median": 0.00021013930925846164
+  }
+ },
+ "hybrid": {
+  "ns_per_particle_step": 396,
+  "disc": {
+   "particles": 60000,
+   "moved": 2.3131191836160268,
+   "median": 0.00035887539733295195,
+   "percentile_99": 0.01505833865738583,
+   "double_precision_median": 0.0003596158020398206
+  },
+  "halo": {
+   "particles": 100000,
+   "moved": 5.082814762338206,
+   "median": 5.670879993200417e-05,
+   "percentile_99": 0.0031105828454465754,
+   "double_precision_median": 5.600034526749632e-05
+  }
+ }
+}

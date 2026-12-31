@@ -1,0 +1,24 @@
+# Heavy disc with almost no halo: the bar instability wins.
+name = "barre"
+
+[disc]
+particles = 2_000_000
+start = "cool"
+Q = 1.2
+radius = 5.0
+
+[halo]
+speed = 0.25
+core = 1.0
+
+[grid]
+rings = 190           # the bar throws stars far from the disc
+spokes = 192
+unit = 0.05
+softening = 0.1
+harmonics = [0, 2, 4, 6, 8]   # no odd m: a rigid halo falsifies the m = 1 mode
+
+[time]
+step = 0.04
+end = 100.0
+frame = 0.4
