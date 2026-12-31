@@ -117,8 +117,9 @@ that it needs more of them: the growth rate is 10 % too high at 0.01.
 | Sphere of 100,000 particles | 0.0002 | 1.8 |
 | Disc (60,000) in a live halo (100,000) | disc 0.0004, halo 0.00006 | 2.3 and 5.1 |
 
-**Clusters:** over 56 clusters of 500 equal stars, the first pair bound by more than 10 kT
-appears at t = 140 ± 7 (median); Giersz and Heggie (1994) publish 151, also over 56 clusters.
+**Clusters:** over 168 clusters of 500 equal stars, the first pair bound by more than 10 kT
+appears at t = 145 ± 4 (median); Giersz and Heggie (1994) publish 151, over 56 clusters. Pairs
+above 3 kT appear 11 % earlier than published (120 ± 4 against 135), for a reason not yet known.
 
 ![Comparison](validation/comparison.png)
 

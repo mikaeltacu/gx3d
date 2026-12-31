@@ -52,7 +52,7 @@ def one(seed):
 
 
 if __name__ == "__main__":
-    runs = int(sys.argv[1]) if len(sys.argv) > 1 else 56
+    runs = int(sys.argv[1]) if len(sys.argv) > 1 else 168
     with Pool() as pool:
         rows = []
         for row in pool.imap_unordered(one, range(1, runs + 1)):

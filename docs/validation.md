@@ -132,19 +132,21 @@ Hernquist, King). A stable disc (m = 0 only) in a live halo keeps its radii cont
 
 Plummer clusters of 500 equal stars, N-body units. Giersz and Heggie (1994, MNRAS 270, 298,
 table 2) give, over 56 clusters, the median date of the first pair with a binding energy above
-a threshold (3/2 kT is the mean kinetic energy of a star). GX3D, also 56 clusters, counting
-only the pairs that last:
+a threshold (3/2 kT is the mean kinetic energy of a star). GX3D, 168 clusters, counting only the
+pairs that last:
 
-| threshold | published | GX3D |
+| threshold | published (56 clusters) | GX3D (168 clusters) |
 |---|---|---|
-| 3 kT | 135 | 123 ± 6 |
-| 10 kT | 151 | 140 ± 7 |
+| 3 kT | 135 | 120 ± 4 |
+| 10 kT | 151 | 145 ± 4 |
 
-The paper gives no error; with the same number of clusters, theirs should be close to ours. The
-differences (12 and 11, for a combined error of 9 to 10) are therefore compatible with chance.
-Both go the same way: a bias of a few per cent is not excluded. At 1 kT (119 published, 76 ± 7
-here) the comparison is meaningless: the paper counts only the pairs that its code treats
-apart, we count all pairs, even loose ones.
+The paper gives no error; resampling our runs, a median over 56 clusters is uncertain by 7.
+At 10 kT the two dates are compatible (0.8 times the combined error). At 3 kT, GX3D is 11 %
+earlier, twice the combined error: chance alone is unlikely. The cause is not established; the
+paper may not count pairs exactly as we do. A code written independently from the GX3D manual
+finds the same dates as GX3D (124 and 152). At 1 kT (119 published, 67 ± 4 here) the comparison
+is meaningless: the paper counts only the pairs that its code treats apart, we count all pairs,
+even loose ones.
 
 The paper puts the end of the collapse at 164: this is the minimum of the central potential
 averaged over all the clusters, published without an error and judged very uncertain by its
@@ -181,7 +183,7 @@ validation/run_galaxy.sh galaxy.tar        # compile GALAXY and run its calculat
 python validation/compare.py               # run gx3d, compare, draw the figure
 python validation/compare3d.py prepare     # before run_galaxy.sh, for the 3D cases
 python validation/compare3d.py             # section 5
-python validation/collapse.py              # section 7, 6 minutes
+python validation/collapse.py              # section 7, 20 minutes
 python validation/warm.py                  # section 4; delete warm.json to recompute everything (5 min)
 ```
 
